@@ -46,3 +46,6 @@ OpenAI: You have two cows. You establish a non-profit because humanity's milk su
 Situational Awareness: You do not have cows. You write a 165-page manifesto explaining how cows will become gods, transform civilisation, and trigger a geopolitical arms race. You raise billions and leverage your portfolio. You lose two-thirds in three months. You can predict the end of civilisation but not a margin call.  
 
 AMI Labs: You have two cows. You explain that producing increasingly large quantities of milk is not intelligence. Your cows do not produce milk. Your cows will eventually teach themselves how to drive in under 20 hours and get themselves to the farm to buy some.  
+
+---
+
